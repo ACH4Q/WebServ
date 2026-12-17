@@ -1,41 +1,39 @@
-        # WebServ
+# WebServ
 
-        HTTP/1.1 web server implemented in C++
+HTTP/1.1 web server from scratch in C++
 
-        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
-        **Program / context:** 1337 / 42-style curriculum  
-        **Default branch:** `main`
+**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+**Context:** 1337 / ALX / personal lab work
 
-        ## Overview
+## Overview
 
-        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
+Implement a standards-oriented **HTTP/1.1** server in modern C++: sockets, request parsing, routing, static files, and CGI — without relying on a framework.
 
 ## Highlights
 
-- HTTP/1.1 request parsing and response generation in C++
-- Non-blocking I/O concepts and multi-client handling (curriculum scope)
-- Configuration-driven virtual hosts / routes where implemented
+- HTTP/1.1 request/response handling in C++
+- Non-blocking I/O and multi-client handling (curriculum scope)
+- Config-driven virtual hosts / routes where implemented
+- Static site + CGI execution paths
 
-        ## Repository layout
+## Repository layout
 
-        - `Makefile`
+- `Makefile`
 - `README.md`
-- `config/`
-- `includes/`
-- `srcs/`
-- `www/`
+- `config`
+- `includes`
+- `srcs`
+- `www`
 
 ## Build / run
 
-`make`
+`make` then run the binary with a config from `config/`
 
-> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+## Notes
 
-        ## Notes
+- Prefer the subject PDF or local `Makefile` when instructions differ by folder.
+- Early commits may be student-era — this README is the current entry point.
 
-        - Some directories are standalone exercises; open the folder you care about first.
-        - Commit history may include early student work — the README is the current professional entry point.
+## License
 
-        ## License
-
-        Educational / portfolio use unless a LICENSE file is present in the repository.
+Educational / portfolio use unless a `LICENSE` file is present.
