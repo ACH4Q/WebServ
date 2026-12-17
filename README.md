@@ -1,55 +1,41 @@
-*This project has been created as part of the 42 curriculum by <login1>, <login2>.*
+        # WebServ
 
-# Webserv
+        HTTP/1.1 web server implemented in C++
 
-## Description
+        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+        **Program / context:** 1337 / 42-style curriculum  
+        **Default branch:** `main`
 
-Webserv is a custom HTTP server written in C++98, inspired by the behavior and architecture of NGINX. The goal of this project is to understand how a web server works internally by rebuilding its core features from scratch.
+        ## Overview
 
-This project focuses on low-level networking, socket programming, HTTP request parsing, event-driven I/O, process management, and configuration handling. The server must be able to handle multiple client connections simultaneously while respecting the HTTP/1.1 protocol.
+        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
 
-Main objectives of the project include:
+## Highlights
 
-- Building a fully functional HTTP server
-- Managing multiple clients using non-blocking I/O
-- Supporting GET, POST, and DELETE methods
-- Handling file uploads
-- Executing CGI scripts
-- Parsing custom configuration files
-- Managing routes, redirections, and error pages
+- HTTP/1.1 request parsing and response generation in C++
+- Non-blocking I/O concepts and multi-client handling (curriculum scope)
+- Configuration-driven virtual hosts / routes where implemented
 
-This project provides practical experience with system programming and helps develop a deeper understanding of how modern web servers operate.
+        ## Repository layout
 
----
+        - `Makefile`
+- `README.md`
+- `config/`
+- `includes/`
+- `srcs/`
+- `www/`
 
-## Features
+## Build / run
 
-- C++98 compliant implementation
-- Non-blocking sockets
-- `epoll(epoll_create/epoll_ctl/epoll_wait)` for multiplexing
-- HTTP/1.1 request handling
-- GET, POST, DELETE methods
-- Static file serving
-- File upload support
-- Large file support
-- CGI execution (Python/PHP/BASH/...)
-- Custom error pages
-- Multiple server blocks
-- Route configuration
-- Client body size limits
-- Autoindex support
-- Redirections
+`make`
 
----
+> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
 
-## Instructions
+        ## Notes
 
-### Compilation
+        - Some directories are standalone exercises; open the folder you care about first.
+        - Commit history may include early student work — the README is the current professional entry point.
 
-Clone the repository and compile the project using `make`.
+        ## License
 
-```bash
-git clone <https://github.com/ACH4Q/WebServ.git>
-cd webserv
-make
-./webserv config/websrv.conf
+        Educational / portfolio use unless a LICENSE file is present in the repository.
