@@ -2,8 +2,8 @@
 
 HTTP/1.1 web server from scratch in C++
 
-**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
-**Context:** 1337 / ALX / personal lab work
+**Authors:** Achaq Mohammed Amine  |  Soufiane El Bourakkadi 
+**Context:** 1337 Project
 
 ## Overview
 
